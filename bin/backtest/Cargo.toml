@@ -1,0 +1,18 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[package]
+name    = "backtest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow             = { workspace = true }
+chrono             = { workspace = true }
+domain             = { workspace = true }
+dotenvy            = { workspace = true }
+ict                = { workspace = true }
+mt5-client         = { workspace = true }
+risk               = { workspace = true }
+rust_decimal       = { workspace = true }
+tokio              = { workspace = true }
+tracing            = { workspace = true }
+tracing-subscriber = { workspace = true }
